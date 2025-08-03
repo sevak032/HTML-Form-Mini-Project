@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<form>
+    <h2>Job Application</h2>
+
+    <label for="studentname">Student Name : </label>
+    <input type="text" id=" studentname" name="name of student" placeholder=" Enter Student Name">
+
+    <br><br>
+
+    <label for="emailid">Email Id : </label>
+    <input type="text" id="emailid" name="email of student" placeholder=" Enter Email Id">
+
+    <br><br>
+
+
+    <label for="phone no">Mobile Number : </label>
+    <input type="text" id="phone no" name="mobile number of student" placeholder="Enter Mobile No.">
+
+    <br><br>
+
+
+    <label for="resume">Upload Resume : </label>
+    <input type="file" id=" resume" name="resume of student" placeholder="Upload Resume">
+
+    <br><br>
+
+
+    <label for="workexprience">Work Exprience (in year) : </label>
+    <input type="number" id=" workexprience" name="workexprience of student" min="0" max="10" placeholder="Exp...">
+
+    <br><br>
+
+    <fieldset>
+            <legend>Skill</legend>
+
+            <label for="box1"> HTML </label>
+            <input type="checkbox"  id="box1" name="skill">
+
+            <label for="box2"> CSS  </label>
+            <input type="checkbox"  id="box2" name="skill">
+
+            <label for="box3"> Java-Script </label>
+            <input type="checkbox"  id="box3" name="skill">
+    </fieldset>
+
+    <br><br>
+
+    <label for="education">Higher Education : </label>
+    <select name="education" id="education">
+        <option value="10th Pass Out" id="education"> 10th Pass Out</option>
+        <option value="12th Pass Out" id="education"> 12th Pass Out</option>
+        <option value="UG" id="education"> Under Gradution</option>
+        <option value="PG" id="education"> Post Gradution</option>
+        <option value="B.Tec" id="education"> B.tec</option>
+        <option value="BCA" id="education"> BCA</option>
+        <option value="B.sc" id="education"> B.sc</option>
+        <option value="B.com" id="education"> B.com</option>
+        <option value="BA" id="education">BA</option>
+        <option value="BBA" id="education">BBA</option>
+
+    </select>
+
+    <br><br>
+
+
+    <fieldset>
+        <legend>Work Type</legend>
+
+
+        <label for="job1">Full Time</label>
+        <input type="radio" id="Job1" name="jobtype">
+
+
+        <label for="job2">Part Time</label>
+        <input type="radio" id="Job2" name="jobtype">
+
+
+        <label for="job3">Work From Home</label>
+        <input type="radio" id="Job3" name="jobtype">
+    </fieldset>
+
+    <br><br>
+
+    <label for="comment"> Additional Comment : </label> <br>
+    <textarea name="Additional Comment" id="Comment" rows="5" cols="25"></textarea>
+    <button>Sumbit</button>
+</form>
+</body>
+</html>
